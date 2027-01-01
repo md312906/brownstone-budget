@@ -4,7 +4,7 @@ import { createClient } from '@supabase/supabase-js';
 import { Wallet, Plus, Target, ReceiptText, LogOut, Leaf, TrendingUp, Trash2, CheckCircle2, Menu, X } from 'lucide-react';
 import './style.css';
 
-const url = 'https://wdkgmjeprerfgvqvxcv.supabase.co';
+const url = https://wdkgmjeprerfxgvqvxcv.supabase.co/rest/v1/
 const key = import.meta.env.VITE_SUPABASE_ANON_KEY;
 const supabase = url && key ? createClient(url, key) : null;
 const money = n => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(Number(n||0));
